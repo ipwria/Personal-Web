@@ -1,0 +1,241 @@
+@media only screen and (max-width: 1200px) {
+    .home-content_title {
+        font-size: 4rem;
+    }
+
+    .home {
+        height: 70rem;
+    }
+
+}
+
+@media only screen and (max-width: 992px) {
+    .container {
+        max-width: 72rem;
+    }
+
+    .nav-title {
+        font-size: 4rem;
+    }
+
+    .nav-menu_item {
+        margin-left: 2rem;
+    }
+
+    .home-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+    }
+
+    .home-pic {
+        margin: 0 auto;
+    }
+
+    .home {
+        margin-top: 5rem;
+        background-image: none;
+    }
+
+    .home .row {
+        flex-direction: column-reverse;
+
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-cover,
+    .about-content {
+        flex-basis: auto;
+    }
+
+    .about {
+        min-height: auto;
+    }
+
+    .about-content {
+        padding: 4rem;
+    }
+
+    .about-content_discription {
+        margin-bottom: 4rem;
+    }
+    .resume-list-left::before,
+    .resume-list-left_item::before,
+    .resume-right-list_title::before
+    {
+        content: none;
+    }
+    .resume-list-left_svg{
+        display: none;
+    }
+    .resume-list-left{
+        flex-direction: row;
+        gap: 2rem;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        min-height: auto;
+        box-shadow: none;
+        background-color: transparent;
+    }
+    .resume-list-left_item{
+        background-color: var(--primary-color);
+        border-radius: 2rem;
+        padding: 1rem 1.5rem;
+        margin-bottom: 0;
+    }
+    .resume-list-left_name{
+        margin: 0;
+        font-size: 1.6rem;
+    }
+    .resume-content--show{
+        border-left: none;
+        padding-left: 0;
+    }
+    .contact-map{
+        display: none;
+    }
+    .contact-form{
+        margin-right: auto;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .container {
+        max-width: 54rem;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        background-color: var(--section-bg-color);
+        flex-direction: column;
+        width: 100%;
+        right: 0;
+        left: 0;
+        align-items: center;
+        justify-content: center;
+        transition: all 200ms ease-in;
+        height: 0;
+        overflow: hidden;
+
+    }
+
+    .nav-menu--open {
+        height: 33rem;
+    }
+
+    .nav-menu_item {
+        margin-left: 0;
+        margin-bottom: 2rem;
+    }
+
+    .nav-menu_item:first-child {
+        margin-top: 2rem;
+    }
+
+    .nav-toggle_icon {
+        display: flex;
+    }
+
+    .cover {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 5%);
+        z-index: -1;
+        opacity: 0;
+        transition: all 200ms ease-in;
+    }
+
+    .cover--show {
+        z-index: 99;
+        opacity: 1;
+    }
+
+    .about-content {
+        padding: 2rem 4rem;
+    }
+
+}
+
+@media only screen and (max-width: 576px) {
+    *{
+        cursor: default !important;
+    }
+    .container {
+        max-width: 100%;
+    }
+
+    .home-pic {
+        width: 40rem;
+        height: 40rem;
+    }
+
+    .home-content_links .btn,
+    .home-content_links {
+        width: 100%;
+    }
+
+    .home-content_link1 {
+        margin-right: 0;
+        margin-bottom: 1rem;
+
+    }
+
+    .about-links_wrapper .home-content_link1,
+    .about-links_wrapper .home-content_link2 {
+
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 410px) {
+    .home-content_name {
+        font-size: 1.5rem;
+    }
+
+    .home-content_title {
+        font-size: 2.5rem;
+
+    }
+
+    .home-content_caption {
+        font-size: 1.5rem;
+
+    }
+
+    .home-pic {
+        width: 32rem;
+        height: 32rem;
+        border-width: 0.5rem;
+        background-position: -1rem -6rem;
+    }
+
+    .aboutus {
+        margin-top: 0;
+    }
+
+}
+
+@media only screen and (max-width: 350px) {
+    .home-pic {
+        width: 22rem;
+        height: 22rem;
+        background-position: -5rem -14rem;
+        border-width: 0rem;
+    }
+    .service-shaper{
+        display: none;
+    }
+    .service-title{
+        font-size: 2rem;
+    }
+
+}
